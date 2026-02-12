@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" style="scroll-padding-top: 100px;">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rahma Nagib | Product Designer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=DM+Sans:wght@400;500;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              // New Palette based on "Live Like a Girlie"
+              cream: '#F9F4F0', // Main Background
+              pink: '#F2C4CE',  // Secondary Backgrounds / Accents
+              green: '#2C4A3B', // Buttons / Strong Accents
+              brown: '#3C2A21', // Main Text
+              red: '#A63C3C',   // Highlights
+              
+              // Mapping to existing class names to minimize refactor friction, but updated values
+              primary: '#F9F4F0', // Cream
+              secondary: '#F2C4CE', // Pink
+              accent: '#2C4A3B', // Deep Green
+              dark: '#3C2A21', // Dark Brown
+              
+              // Dev Mode remains darker
+              'code-bg': '#050505',
+              'code-primary': '#00FF41',
+              'code-secondary': '#BD00FF',
+            },
+            fontFamily: {
+              sans: ['DM Sans', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+              display: ['Playfair Display', 'serif'], // Swapped Syne for Playfair
+              mono: ['Space Mono', 'monospace'],
+            },
+            backgroundImage: {
+              'noise': "url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.05%22/%3E%3C/svg%3E')",
+              'paper': "linear-gradient(to bottom right, #F9F4F0, #F1EBE5)",
+            },
+            animation: {
+              'spin-slow': 'spin 15s linear infinite',
+              'float': 'float 8s ease-in-out infinite',
+              'float-delayed': 'float 8s ease-in-out 4s infinite',
+              'void-bloom': 'voidBloom 1.5s cubic-bezier(0.25, 1, 0.5, 1) forwards',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
+                '50%': { transform: 'translateY(-20px) rotate(5deg)' },
+              },
+              voidBloom: {
+                '0%': { transform: 'scale(0.9) translateY(20px)', opacity: '0', filter: 'blur(10px)' },
+                '100%': { transform: 'scale(1) translateY(0)', opacity: '1', filter: 'blur(0px)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Hide scrollbar */
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      
+      body {
+        background-color: #F9F4F0;
+        color: #3C2A21;
+        overflow-x: hidden;
+      }
+
+      /* 3D Transform Utilities */
+      .preserve-3d { transform-style: preserve-3d; }
+      .backface-hidden { backface-visibility: hidden; }
+      .rotate-y-180 { transform: rotateY(180deg); }
+      
+      /* Soft shadows for the new aesthetic */
+      .shadow-soft {
+        box-shadow: 0 20px 40px -15px rgba(60, 42, 33, 0.1);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "framer-motion": "https://esm.sh/framer-motion@^12.34.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
